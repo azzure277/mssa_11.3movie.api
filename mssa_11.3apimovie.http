@@ -1,0 +1,6 @@
+@mssa_11._3apimovie_HostAddress = http://localhost:5192
+
+GET {{mssa_11._3apimovie_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
